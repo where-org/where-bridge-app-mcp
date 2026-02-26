@@ -1,6 +1,6 @@
 {
   "name": "@where-org/where-bridge-app-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "where-bridge module that provides MCP access to where-server",
   "license": "MIT",
   "author": "Masafumi Sasahara <masafumi@sashara.io> (https://github.com/masafumi-sasahara)",
