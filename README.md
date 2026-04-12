@@ -1,6 +1,6 @@
 # where-bridge-app-mcp
 
-where-bridge module that provides MCP (Model Context Protocol) access to where-server.
+where-bridge-app-module. Provides MCP (Model Context Protocol) access to where-server.
 
 ## Installation
 
@@ -22,7 +22,7 @@ Add the following to `config/bridge-app.yaml`:
   app:
     module: '@where-org/where-bridge-app-mcp/stdio'
     meta:
-        credential: [CREDENTIAL_NAME]
+      credential: [CREDENTIAL_NAME]
     [CREDENTIAL_NAME]:
       url: ${MCP_WHERE_SERVER_URL}
       readOnly: ${MCP_READONLY:-true}
@@ -41,11 +41,11 @@ Add the following to `config/bridge-app.yaml`:
       readOnly: ${MCP_READONLY:-true}
 ```
 
-## Credential Options
+### Credential
 
 | Key | Description | Default |
 |-----|-------------|---------|
-| `url` | URL of the where-server-app | *(required)* |
+| `url` | where-server URL | *(required)* |
 | `readOnly` | Restrict to read-only operations | `true` |
 
 ## License
