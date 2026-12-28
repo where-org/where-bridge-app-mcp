@@ -14,8 +14,6 @@
   <b>where-bridge-app-mcp</b> <i>where-bridge-app-module. Provides MCP access to where-server</i>
 </p>
 
-<hr>
-
 ## インストール
 
 ```sh
