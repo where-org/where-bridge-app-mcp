@@ -5,7 +5,7 @@
 <h1 align="center">where-bridge-app-mcp</h1>
 
 <p align="center">
-  <b>where-bridge-app-mcp</b> <i>where-bridge-app-module. Provides MCP access to where-server</i>
+  <i>where-bridge-app-module. Provides MCP access to where-server</i>
 </p>
 
 <p align="center">
