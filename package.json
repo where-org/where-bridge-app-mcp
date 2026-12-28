@@ -17,6 +17,9 @@
     "./http": "./lib/where-bridge-app-mcp-http.js",
     "./stdio": "./lib/where-bridge-app-mcp-stdio.js"
   },
+  "files": [
+    "lib/"
+  ],
   "engines": {
     "node": ">=22"
   },

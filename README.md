@@ -1,3 +1,5 @@
+<h1 align="center">where-bridge-app-mcp</h1>
+
 <p align="center">
   <a href="https://www.npmjs.com/package/@where-org/where-bridge-app-mcp"><img src="https://img.shields.io/npm/v/@where-org/where-bridge-app-mcp?labelColor=222&color=fff" alt="npm"></a>
   <a href="https://www.npmjs.com/package/@where-org/where-bridge-app-mcp"><img src="https://img.shields.io/node/v/@where-org/where-bridge-app-mcp?labelColor=222&color=fff" alt="Node.js"></a>
@@ -11,7 +13,7 @@
 <hr>
 
 <p align="center">
-  <b>where-bridge-app-mcp</b> <i>where-bridge-app-module. Provides MCP (Model Context Protocol) access to where-server</i>
+  <b>where-bridge-app-mcp</b> <i>where-bridge-app-module. Provides MCP access to where-server</i>
 </p>
 
 ## Installation
