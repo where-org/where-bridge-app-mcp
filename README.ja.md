@@ -2,7 +2,7 @@
   <a href="https://github.com/where-org/where-bridge-app-mcp/blob/main/README.md">EN</a> | JA
 </p>
 
-<h1 align="center">where-bridge-app-mcp</h1>
+<h3 align="center">where-bridge-app-mcp</h3>
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@where-org/where-bridge-app-mcp"><img src="https://img.shields.io/npm/v/@where-org/where-bridge-app-mcp?labelColor=222&color=fff" alt="npm"></a>
