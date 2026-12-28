@@ -1,13 +1,13 @@
+<p align="right">
+  EN | <a href="https://github.com/where-org/where-bridge-app-mcp/blob/main/README.ja.md">JA</a>
+</p>
+
 <h1 align="center">where-bridge-app-mcp</h1>
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@where-org/where-bridge-app-mcp"><img src="https://img.shields.io/npm/v/@where-org/where-bridge-app-mcp?labelColor=222&color=fff" alt="npm"></a>
   <a href="https://www.npmjs.com/package/@where-org/where-bridge-app-mcp"><img src="https://img.shields.io/node/v/@where-org/where-bridge-app-mcp?labelColor=222&color=fff" alt="Node.js"></a>
   <a href="https://github.com/where-org/where-bridge-app-mcp/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/@where-org/where-bridge-app-mcp?labelColor=222&color=fff" alt="License"></a>
-</p>
-
-<p align="center">
-  EN | <a href="https://github.com/where-org/where-bridge-app-mcp/blob/main/README.ja.md">JA</a>
 </p>
 
 <hr>
@@ -49,7 +49,7 @@ Add the following to `config/bridge-app.yaml`:
   app:
     module: '@where-org/where-bridge-app-mcp/http'
     meta:
-        credential: [CREDENTIAL_NAME]
+      credential: [CREDENTIAL_NAME]
     [CREDENTIAL_NAME]:
       url: ${MCP_WHERE_SERVER_URL}
       readOnly: ${MCP_READONLY:-true}
@@ -61,6 +61,7 @@ Add the following to `config/bridge-app.yaml`:
 |-----|-------------|---------|
 | `url` | where-server URL | *(required)* |
 | `readOnly` | Restrict to read-only operations | `true` |
+| `port` | Port to listen on (Streamable HTTP only) | `5590` |
 
 ## License
 
