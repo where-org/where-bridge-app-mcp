@@ -60,6 +60,12 @@ npm install @where-org/where-bridge-app-mcp
 | `url` | where-server の URL | *(必須)* |
 | `readOnly` | 読み取りだけに制限する | `true` |
 | `port` | 待ち受けるポート（Streamable HTTP だけ） | `5590` |
+| `bind` | 待ち受けるアドレス（Streamable HTTP だけ） | `127.0.0.1` |
+| `origin` | 許す `Origin`。1 つか配列（Streamable HTTP だけ）。ほかは 403 で断る。`Origin` が無いときは受け入れる | なし |
+
+認証はありません。`0.0.0.0` にすると、ポートに届く人は誰でも、設定した API キーで where-server を使えます。
+
+許した origin の Web ページは、ブラウザからサーバーを呼べます（CORS）。信頼する origin だけを書きます。`*` はワイルドカードになりません。
 
 ## ライセンス
 

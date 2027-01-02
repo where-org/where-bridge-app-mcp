@@ -60,6 +60,12 @@ Add the following to `config/bridge-app.yaml`:
 | `url` | where-server URL | *(required)* |
 | `readOnly` | Restrict to read-only operations | `true` |
 | `port` | Port to listen on (Streamable HTTP only) | `5590` |
+| `bind` | Address to listen on (Streamable HTTP only) | `127.0.0.1` |
+| `origin` | Allowed `Origin`, one or an array (Streamable HTTP only). Any other is rejected with 403. Requests without `Origin` are accepted | none |
+
+There is no authentication. With `0.0.0.0`, anyone who can reach the port can use where-server with the configured API key.
+
+Web pages of an allowed origin can call the server from the browser (CORS). List only origins you trust. `*` is not a wildcard.
 
 ## License
 
